@@ -43,7 +43,7 @@ export default function DrawerNavegador() {
       <Drawer.Screen
         name="Mi Entrenamiento"
         component={TabNavegador}
-        options={{ title: 'Mi Entrenamiento' }}
+        options={{ title: 'GymPro Mateo Muñoz' }}
       />
 
       <Drawer.Screen
